@@ -5,6 +5,9 @@
 #include <thread>
 #include <chrono>
 
+#include <algorithm>  // Add this
+using namespace std::chrono;  // Add this
+
 class ScrollManager::Impl {
 public:
     Impl() : isRunning(false), isEnabled(true) {}
